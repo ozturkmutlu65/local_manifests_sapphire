@@ -33,11 +33,9 @@
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-24.0" />
 
-    <!-- Apps: Wave replaces FM2, Rhythm replaces Twelve -->
+    <!-- Apps: Rhythm replaces Twelve, Wave replaces FM2 (FM2 is left out in device.mk;
+         the ROM's fm-commonsys stays for the FM libraries Wave uses) -->
     <remove-project name="LineageOS/android_packages_apps_Twelve" />
-    <remove-project name="LineageOS/android_vendor_qcom_opensource_fm-commonsys" />
-    <!-- FM libraries (qcom.fmradio, JNI, HAL) without the FM2 app -->
-    <project path="vendor/qcom/opensource/commonsys/fm" name="android_vendor_qcom_opensource_fm-commonsys" remote="ozturkmutlu65" revision="wave" />
     <project path="packages/apps/Wave" name="Wave" remote="ozturkmutlu65" revision="main" />
     <project path="packages/apps/Rhythm" name="Ritim-Music" remote="ozturkmutlu65" revision="main" />
 

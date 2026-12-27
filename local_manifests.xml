@@ -7,6 +7,7 @@
     <remote name="sapphire-sm6225" fetch="https://github.com/sapphire-sm6225" clone-depth="1" />
     <remote name="LineageOS" fetch="https://github.com/LineageOS" clone-depth="1" />
     <remote name="saroj-nokia" fetch="https://github.com/saroj-nokia" clone-depth="1" />
+    <remote name="Evolution-X-Devices" fetch="https://github.com/Evolution-X-Devices" clone-depth="1" />
 
     <!-- Repos -->
     <!-- Device -->
@@ -33,7 +34,7 @@
     <project path="hardware/dolby" name="hardware_dolby" remote="ozturkmutlu65" revision="16" />
 
     <!-- Hardware -->
-    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-24.0" />
+    <project path="hardware/xiaomi" name="hardware_xiaomi" remote="Evolution-X-Devices" revision="cnb-q2" />
 
     <!-- QCOM CAF (sm6225): common is the fork that knows bengal on 5.15 (TARGET_BOARD_SUFFIX _515).
          The linkfiles are the ROM's own ones plus sm6225. -->

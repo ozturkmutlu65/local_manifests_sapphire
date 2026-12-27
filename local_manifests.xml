@@ -58,7 +58,9 @@
     <project path="hardware/qcom-caf/sm6225/audio/pal" name="vendor_qcom_opensource_arpal-lx" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
     <project path="hardware/qcom-caf/sm6225/audio/primary-hal" name="hardware_qcom_audio" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
     <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="vendor_qcom_opensource_data-ipa-cfg-mgr" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
-    <project path="hardware/qcom-caf/sm6225/dataipa" name="vendor_qcom_opensource_dataipa" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
+    <!-- Kept outside hardware/qcom-caf/sm6225: ipacm (data-ipa-cfg-mgr) has a soong_namespace without
+         imports, so it only finds libipanat when that is in the root namespace. -->
+    <project path="vendor/qcom/opensource/dataipa-sm6225" name="vendor_qcom_opensource_dataipa" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
     <project path="hardware/qcom-caf/sm6225/display" name="hardware_qcom_display" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
     <project path="hardware/qcom-caf/sm6225/media" name="hardware_qcom_media" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
     <project path="device/qcom/sepolicy_vndr/sm6225" name="device_qcom_sepolicy_vndr" remote="sapphire-sm6225" revision="lineage-24.0-caf-sm6225" />
